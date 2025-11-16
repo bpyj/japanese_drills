@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Voice Drill – Multi (EN → JA)</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="card">
+        <h1>Translate this sentence</h1>
+
+        <div class="row" style="margin-top: 6px; margin-bottom: 4px;">
+          <span class="note">Unit:</span>
+          <select id="unitSelect" class="unitSelect">
+            <option value="basics">Basics</option>
+            <option value="travel">Travel</option>
+          </select>
+        </div>
+
+        <div class="sub">
+          <span><b id="counter">1</b>/<span id="total">1</span></span>
+          <div class="bar"><div id="fill" class="fill"></div></div>
+          <div class="score">
+            <span class="badge">🔥 Streak: <b id="streak">0</b></span>
+            <span class="badge">🏆 Best: <b id="best">0</b></span>
+            <span class="badge">✅ Correct: <b id="correct">0</b></span>
+          </div>
+          <button id="shuffleBtn" class="utilBtn">🔀 Shuffle</button>
+          <button id="resetBtn" class="utilBtn">↺ Reset Streak</button>
+        </div>
+
+        <div class="prompt">
+          <div class="avatar"></div>
+          <div class="bubble">
+            <b id="englishPrompt"></b>
+            <div class="note" id="tip">
+              Tip: Tap below to cycle accepted Japanese answers.
+            </div>
+            <div id="romaji" class="romaji"></div>
+            <div class="row">
+              <button id="cycleBtn" class="tipBtn">🔄 Show Phrase</button>
+              <button id="insertBtn" class="tipBtn">📋 Insert Hint</button>
+            </div>
+          </div>
+        </div>
+
+        <textarea
+          id="answer"
+          placeholder="Type or speak your answer in Japanese"
+        ></textarea>
+        <div class="row">
+          <button id="micBtn" class="mic" title="Voice input">🎤</button>
+          <button id="checkBtn" class="checkBtn">CHECK</button>
+          <button id="clearBtn" class="clearBtn">🗑 Clear</button>
+          <span class="status" id="status"></span>
+        </div>
+
+        <div id="result" style="margin-top: 12px"></div>
+
+        <div class="row" style="margin-top: 14px">
+          <button id="prevBtn" class="navBtn">⬅️ Prev</button>
+          <button id="nextBtn" class="navBtn">Next ➡️</button>
+        </div>
+
+        <div class="note">
+          🎤 Speak Japanese (ja-JP). On iPhone use Safari and allow microphone
+          access.
+        </div>
+      </div>
+    </div>
+
+    <script src="drills.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
